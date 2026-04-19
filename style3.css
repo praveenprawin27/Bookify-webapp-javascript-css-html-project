@@ -1,0 +1,179 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background Image */
+body {
+  font-family: "Poppins", sans-serif;
+  background: url("https://images.unsplash.com/photo-1512820790803-83ca734da794") no-repeat center/cover;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Dark overlay for readability */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: -1;
+}
+
+/* Navbar */
+.navbar {
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+  letter-spacing: 2px;
+  backdrop-filter: blur(10px);
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Glass Cards */
+.book-container {
+  width: 260px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.book-container:hover {
+  transform: scale(1.05);
+}
+
+.book-container h2 {
+  color: #ffd166;
+}
+
+.book-container h5 {
+  color: #ddd;
+  margin-bottom: 10px;
+}
+
+.book-container p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Delete Button */
+.book-container button {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-container button:hover {
+  transform: scale(1.1);
+}
+
+/* Floating Button */
+.add-button {
+  font-size: 35px;
+  padding: 15px 25px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0,114,255,0.7);
+  transition: 0.3s;
+}
+
+.add-button:hover {
+  transform: rotate(90deg) scale(1.1);
+}
+
+/* Overlay */
+.popup-overlay {
+  background: rgba(0,0,0,0.7);
+  position: fixed;
+  inset: 0;
+  display: none;
+}
+
+/* Popup */
+.popup-box {
+  width: 90%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  display: none;
+  animation: popupAnim 0.3s ease forwards;
+}
+
+/* Animation */
+@keyframes popupAnim {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%) scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* Inputs */
+.popup-box input,
+.popup-box textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+/* Placeholder */
+.popup-box input::placeholder,
+.popup-box textarea::placeholder {
+  color: #ddd;
+}
+
+/* Buttons */
+.popup-box button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#add-book {
+  background: #00c6ff;
+  color: white;
+}
+
+#cancel-popup {
+  background: #ff4b2b;
+  color: white;
+}

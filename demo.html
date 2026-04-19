@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bookify</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style3.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="navbar">
+    <h1>Bookify</h1>
+  </div>
+  <div class="container">
+    <div class="book-container">
+      <h2>Psychology of Money</h2>
+      <h5>Author</h5>
+      <p>Who Are You is the eighth studio album by the English rock band the Who, released on 18 August 1978 by Polydor Records in the United Kingdom and on 21 August 1978 by MCA Records in the United States.</p>
+      <button onclick="deletebook(event)">Delete</button>
+      
+    </div>
+  </div>
+  <div class="popup-overlay"></div>
+  <div class="popup-box">
+    <h2>Add Book</h2>
+    <form>
+      <input type="text" placeholder="Book Title" id="book-title-input">
+      <input type="text" placeholder="Book Author" id="book-author-input">
+      <textarea placeholder="Short description" id="book-description-input"></textarea><br>
+      <button id="add-book">Add</button>
+      <button id="cancel-popup">Cancel</button>
+    </form>
+    
+  </div>
+  <button class="add-button" id="add-popup-button">+</button>
+  <script src="javascript.js"></script>
+</body>
+</html>
